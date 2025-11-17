@@ -1,0 +1,115 @@
+[
+  {
+    "id": 1,
+    "pergunta": "Qual é o seu principal objetivo agora?",
+    "respostas": [
+      "Perder peso",
+      "Ganhar massa muscular",
+      "Definição corporal",
+      "Melhorar condicionamento"
+    ]
+  },
+  {
+    "id": 2,
+    "pergunta": "Qual é o seu nível atual?",
+    "respostas": [
+      "Iniciante",
+      "Intermediário",
+      "Avançado"
+    ]
+  },
+  {
+    "id": 3,
+    "pergunta": "Quantos dias por semana você consegue treinar?",
+    "respostas": [
+      "1 a 2 dias",
+      "3 a 4 dias",
+      "5 a 6 dias",
+      "Todos os dias"
+    ]
+  },
+  {
+    "id": 4,
+    "pergunta": "Quanto tempo você tem disponível por treino?",
+    "respostas": [
+      "Menos de 20 minutos",
+      "20 a 40 minutos",
+      "40 a 60 minutos",
+      "Mais de 1 hora"
+    ]
+  },
+  {
+    "id": 5,
+    "pergunta": "Onde você pretende treinar?",
+    "respostas": [
+      "Academia",
+      "Em casa",
+      "Ao ar livre",
+      "Ambos"
+    ]
+  },
+  {
+    "id": 6,
+    "pergunta": "Quais equipamentos você possui (se treinar em casa)?",
+    "respostas": [
+      "Nenhum",
+      "Halteres",
+      "Elástico",
+      "Banco de treino",
+      "Vários equipamentos"
+    ]
+  },
+  {
+    "id": 7,
+    "pergunta": "Você possui alguma restrição física?",
+    "respostas": [
+      "Não",
+      "Dor nas costas",
+      "Dor no joelho",
+      "Dor nos ombros",
+      "Outras"
+    ]
+  },
+  {
+    "id": 8,
+    "pergunta": "Qual horário prefere treinar?",
+    "respostas": [
+      "Manhã",
+      "Tarde",
+      "Noite",
+      "Horários variáveis"
+    ]
+  },
+  {
+    "id": 9,
+    "pergunta": "Qual é a sua idade?",
+    "respostas": [
+      "Menos de 18",
+      "18 a 25",
+      "26 a 35",
+      "36 a 45",
+      "46 a 60",
+      "Mais de 60"
+    ]
+  },
+  {
+    "id": 10,
+    "pergunta": "Seu estilo de treino preferido?",
+    "respostas": [
+      "Treino rápido e eficiente (HIIT)",
+      "Treino tradicional de musculação",
+      "Treino de resistência",
+      "Treino leve e progressivo"
+    ]
+  },
+  {
+    "id": 11,
+    "pergunta": "Você já segue algum plano de treino atualmente?",
+    "respostas": [
+      "Não, vou começar agora",
+      "Sim, mas quero melhorar",
+      "Já tentei vários mas não tive resultados",
+      "Sigo mas quero variar"
+    ]
+  }
+]

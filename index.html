@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Quiz - Planilha de Treino</title>
+
+    <link rel="stylesheet" href="./styles/style.css">
+    <script src="./scripts/script.js"></script>
+
+
+    <!-- Adicione o seu pixel code aqui............ -->
+
+
+</head>
+
+<body>
+    <div class="container">
+
+
+        <div class="card" id="quizCard">
+
+            <div class="quiz-title">
+                Seu plano de treino começa aqui — rápido, simples e eficaz.
+            </div>
+
+
+            <div class="progress-wrap" aria-hidden="true">
+                <div class="progress" id="progressBar"></div>
+            </div>
+
+            <div class="quiz-header" style="text-align:center; margin-bottom:20px;">
+                <img src="./images/image quiz.png" style="max-width:250px; width:100%; height:auto;">
+            </div>
+
+            <!-- Steps -->
+            <!-- We'll have 11 screens (1..11). Each .step has data-step number -->
+            <!-- Step 1 -->
+            <div class="step" data-step="1" id="step-1">
+                <div class="question">1. Você é?</div>
+                <div class="options" role="list">
+                    <button class="btn primary" onclick="selectOption('sexo','Masculino')">Homem</button>
+                    <button class="btn primary" onclick="selectOption('sexo','Feminino')">Mulher</button>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="step" data-step="2" id="step-2">
+                <div class="question">2. Qual é o seu principal objetivo com o treino?</div>
+                <div class="options">
+                    <button class="btn primary"
+                        onclick="selectOption('objetivo','Emagrecimento / Definição')">Emagrecimento /
+                        definição</button>
+                    <button class="btn primary"
+                        onclick="selectOption('objetivo','Hipertrofia (ganho de massa)')">Hipertrofia (ganho de
+                        massa)</button>
+                    <button class="btn primary"
+                        onclick="selectOption('objetivo','Condicionamento / Saúde')">Condicionamento / saúde</button>
+                    <button class="btn primary" onclick="selectOption('objetivo','Outro')">Outro</button>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="step" data-step="3" id="step-3">
+                <div class="question">3. Qual seu nível de experiência com treino?</div>
+                <div class="options">
+                    <button class="btn primary" onclick="selectOption('experiencia','Nunca treinei')">Nunca
+                        treinei</button>
+                    <button class="btn primary" onclick="selectOption('experiencia','Treinei alguns meses')">Treinei
+                        alguns meses</button>
+                    <button class="btn primary" onclick="selectOption('experiencia','Já treino há anos')">Já treino há
+                        anos</button>
+                </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="step" data-step="4" id="step-4">
+                <div class="question">4. Quantos dias por semana você pode treinar?</div>
+                <div class="options">
+                    <button class="btn primary" onclick="selectOption('dias','1-2 dias')">1–2 dias</button>
+                    <button class="btn primary" onclick="selectOption('dias','3-4 dias')">3–4 dias</button>
+                    <button class="btn primary" onclick="selectOption('dias','5-6 dias')">5–6 dias</button>
+                </div>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="step" data-step="5" id="step-5">
+                <div class="question">5. Você tem alguma limitação ou lesão que devemos considerar?</div>
+                <div class="options">
+                    <button class="btn primary" onclick="selectOption('lesao','Sim')">Sim, alguma lesão / limitação
+                        física</button>
+                    <button class="btn primary" onclick="selectOption('lesao','Não')">Não</button>
+                </div>
+            </div>
+
+            <!-- Step 6 - Motivational -->
+            <div class="step" data-step="6" id="step-6">
+                <div class="title-lg center">Sua ficha já está quase pronta!</div>
+                <div class="lead center">Treinar faz bem para o corpo e para a mente — mas seu progresso pode depender
+                    em até <strong>70% da alimentação</strong>.</div>
+                <div class="muted-note center"> Por isso, queremos entender seus hábitos alimentares para deixar seu
+                    plano ainda mais preciso e eficaz.</div>
+                <div style="margin-top:16px" class="center">
+                    <button class="btn primary" onclick="goNext()">Continuar</button>
+                </div>
+            </div>
+
+            <!-- Step 7 -->
+            <div class="step" data-step="7" id="step-7">
+                <div class="question">7. Você costuma preparar sua própria comida?</div>
+                <div class="options">
+                    <button class="btn primary" onclick="selectOption('prepara_comida','Sim')">Sim, eu preparo minhas
+                        refeições</button>
+                    <button class="btn primary" onclick="selectOption('prepara_comida','Às vezes')">Às vezes, depende da
+                        rotina</button>
+                    <button class="btn primary" onclick="selectOption('prepara_comida','Não')">Não, normalmente como o
+                        que tenho à disposição</button>
+                </div>
+            </div>
+
+            <!-- Step 8 -->
+            <div class="step" data-step="8" id="step-8">
+                <div class="question">8. Como você avalia sua alimentação atualmente?</div>
+                <div class="options">
+                    <button class="btn primary" onclick="selectOption('alimentacao','Saudável e equilibrada')">Saudável
+                        e equilibrada</button>
+                    <button class="btn primary"
+                        onclick="selectOption('alimentacao','Tento comer bem, mas ainda escorrego')">Tento comer bem,
+                        mas ainda escorrego</button>
+                    <button class="btn primary"
+                        onclick="selectOption('alimentacao','Não sigo nenhum tipo de dieta')">Não sigo nenhum tipo de
+                        dieta</button>
+                    <button class="btn primary"
+                        onclick="selectOption('alimentacao','Alimentação bem desregulada')">Minha alimentação é bem
+                        desregulada</button>
+                </div>
+            </div>
+
+            <!-- Step 9 - Loading / processing -->
+            <div class="step center" data-step="9" id="step-9" aria-live="polite">
+                <div class="title-lg">Processando suas respostas…</div>
+                <div class="lead">Estamos analisando seu perfil para montar a melhor recomendação. Isso leva apenas
+                    alguns segundos.</div>
+                <div class="loader" aria-hidden="true"></div>
+            </div>
+
+            <!-- Step 10 - Main offer -->
+            <div class="step" data-step="10" id="step-10">
+                <div class="title-lg">🎯 Seu plano ideal foi encontrado!</div>
+                <div class="lead">Com base nas suas respostas, recomendamos um plano completo que organiza treinos,
+                    progressão e orientações para acelerar seus resultados com segurança.</div>
+
+                <div class="plano-completo-img" style="text-align:center; margin-bottom:20px;">
+                    <img src="./images/plano completo.png" style="max-width:700px; width:100%; height:auto;">
+                </div>
+
+                <!-- <div style="margin:14px 0" class="result-box">
+                    <div style="font-weight:700; margin-bottom:8px">Plano Completo — Ficha Premium</div>
+                    <div class="muted-note">Treinos estruturados, progressões semanais, guia de execução e suporte por
+                        orientações por e-mail.</div>
+                </div> -->
+
+                <div style="display:flex; gap:10px; margin-top:16px; flex-wrap:wrap;">
+                    <button class="btn primary" onclick="acceptMainOffer()">EU QUERO O PLANO COMPLETO</button>
+                    <button class="btn ghost" onclick="goToStep(11)">Não era exatamento o que eu queria</button>
+                </div>
+
+            </div>
+
+
+            <!-- Step 11 - Simple plan -->
+
+            <div class="step" data-step="11" id="step-11">
+                <div class="title-lg">✨ Plano Básico — Simples e Direto</div>
+                <div class="lead">Uma planilha prática, ideal para começar agora: treinos diretos, sem complicação e
+                    com foco em consistência.</div>
+
+                <div class="plano-completo-img" style="text-align:center; margin-bottom:20px;">
+                    <img src="./images/plano basico.png" style="max-width:700px; width:150%; height:auto;">
+                </div>
+
+                <div style="margin-top:16px; display:flex; gap:10px; flex-wrap:wrap;">
+                    <button class="btn primary" onclick="acceptSimpleOffer()">Quero o Plano Básico</button>
+                </div>
+
+            </div>
+        </div>
+
+    </div> <!-- end card -->
+    </div>
+
+</body>
+
+</html>
